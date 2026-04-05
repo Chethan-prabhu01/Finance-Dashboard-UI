@@ -1,0 +1,101 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+/* ─── CSS VARIABLES ─── */
+:root[data-theme="dark"] {
+  --bg: #0D0F12;
+  --surface: #13171C;
+  --surface2: #191E25;
+  --surface3: #1F252E;
+  --border: rgba(255, 255, 255, 0.07);
+  --border-strong: rgba(255, 255, 255, 0.12);
+  --text: #F0EDE8;
+  --text-secondary: #8A8F99;
+  --text-muted: #555B66;
+  --accent: #C8F064;
+  --accent-dim: rgba(200, 240, 100, 0.12);
+  --accent-border: rgba(200, 240, 100, 0.25);
+  --income: #2ECC71;
+  --income-dim: rgba(46, 204, 113, 0.12);
+  --expense: #E8784A;
+  --expense-dim: rgba(232, 120, 74, 0.12);
+  --blue: #4A90E2;
+  --blue-dim: rgba(74, 144, 226, 0.12);
+  --shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+:root[data-theme="light"] {
+  --bg: #F2F0EC;
+  --surface: #FFFFFF;
+  --surface2: #F8F6F2;
+  --surface3: #EEECe8;
+  --border: rgba(0, 0, 0, 0.08);
+  --border-strong: rgba(0, 0, 0, 0.14);
+  --text: #1A1A1A;
+  --text-secondary: #6B7280;
+  --text-muted: #9CA3AF;
+  --accent: #5A7A0A;
+  --accent-dim: rgba(90, 122, 10, 0.1);
+  --accent-border: rgba(90, 122, 10, 0.2);
+  --income: #16A34A;
+  --income-dim: rgba(22, 163, 74, 0.1);
+  --expense: #DC4A18;
+  --expense-dim: rgba(220, 74, 24, 0.1);
+  --blue: #2563EB;
+  --blue-dim: rgba(37, 99, 235, 0.1);
+  --shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  --shadow-sm: 0 2px 6px rgba(0, 0, 0, 0.06);
+}
+
+/* ─── RESET ─── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  transition: background 0.25s, color 0.25s;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+button { cursor: pointer; }
+
+a { color: inherit; text-decoration: none; }
+
+/* ─── SCROLLBAR ─── */
+::-webkit-scrollbar { width: 6px; height: 6px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: var(--border-strong); border-radius: 3px; }
+
+/* ─── ANIMATIONS ─── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(-12px); }
+  to   { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes scaleIn {
+  from { opacity: 0; transform: scale(0.96); }
+  to   { opacity: 1; transform: scale(1); }
+}
+
+.animate-fade { animation: fadeIn 0.3s ease both; }
+.animate-slide { animation: slideIn 0.25s ease both; }
+.animate-scale { animation: scaleIn 0.2s ease both; }

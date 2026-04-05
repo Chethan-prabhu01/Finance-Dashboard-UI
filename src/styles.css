@@ -1,0 +1,46 @@
+body {
+margin: 0;
+font-family: sans-serif;
+}
+
+.app {
+padding: 20px;
+}
+
+.dark {
+background: #111;
+color: #fff;
+}
+
+header {
+display: flex;
+justify-content: space-between;
+}
+
+.cards {
+display: flex;
+gap: 10px;
+}
+
+.card {
+padding: 15px;
+background: #eee;
+}
+
+.dark .card {
+background: #333;
+}
+
+.transactions table {
+width: 100%;
+margin-top: 10px;
+}
+
+.form input,
+.form select {
+margin: 5px;
+}
+
+button {
+cursor: pointer;
+}
